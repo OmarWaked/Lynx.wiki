@@ -1,8 +1,8 @@
-## Lynx checkout guide
+<h2><img src="https://raw.githubusercontent.com/OmarWaked/Lynx/main/src/lynx.png" width="36" height="36" align="absmiddle" alt=""> Lynx checkout guide</h2>
 
 A shopper shows a one-time QR code. The cashier scans it and sends the itemized receipt. The register waits for the shopper’s app to confirm that it saved the receipt.
 
-[Watch a checkout](https://github.com/OmarWaked/Lynx#readme) · [Connect two devices](https://github.com/OmarWaked/Lynx/blob/main/docs/devices.md) · [Build the Arduino register](https://github.com/OmarWaked/Lynx/blob/main/firmware/README.md)
+[Watch a checkout](https://github.com/OmarWaked/Lynx/blob/main/docs/checkout.gif) · [Connect two devices](https://github.com/OmarWaked/Lynx/blob/main/docs/devices.md) · [Build the Arduino register](https://github.com/OmarWaked/Lynx/blob/main/firmware/README.md)
 
 ### Try a checkout on one computer
 
@@ -15,12 +15,14 @@ npm ci
 npm run dev
 ```
 
-Open [Lynx](http://127.0.0.1:5173) in your browser. On a narrow screen, choose **Try register** to see the cashier’s side.
+Open [Lynx](http://127.0.0.1:5173) on the same computer. On a narrow screen, choose **Try register** to see the cashier’s side.
 
 1. Increase **Oat milk** to two cartons. The basket should show six items totaling **$37.54**.
 2. Choose **Scan shopper code**. The demo reads the QR code from the shopper’s screen. Each code expires after five minutes.
 3. Select **Send receipt**. Look for **Receipt saved** on the shopper’s side and **Receipt delivered** at the register.
-4. Open **Receipts** and check the quantities and total. Open the matching deals to see the sample Oatly offer.
+4. Check the quantities and total on the saved receipt. Choose **3 matching deals** and save the Oatly offer. You can reopen the purchase later under **Receipts**.
+
+To give someone a standalone copy, run `npm run demo` and share `dist/demo/Lynx.html`. It runs both sides of the checkout in one desktop browser.
 
 The products and offers are examples. The demo takes no payment and redeems no coupons.
 
